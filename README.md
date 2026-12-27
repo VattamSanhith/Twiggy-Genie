@@ -2,6 +2,8 @@
 
 Order food safely from **Claude Desktop, Cursor, MCP Inspector**, or **Twiggy's own streaming Genie web agent**, powered by a Streamable HTTP MCP server and **code-enforced safety guardrails**.
 
+**Live Demo:** https://twiggy-genie-jz51.onrender.com/ · **MCP Endpoint:** `https://twiggy-genie-jz51.onrender.com/mcp` · **Eval Token:** `POST https://twiggy-genie-jz51.onrender.com/api/eval/token`
+
 ---
 
 ## Features
